@@ -1,0 +1,14 @@
+{
+  "cursor.cpp.enable": false,
+  "cursor.cpp.disabledLanguages": ["*"],
+  "cursor.completions.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+  "editor.quickSuggestions": {
+    "other": false,
+    "comments": false,
+    "strings": false
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.parameterHints.enabled": false
+}
