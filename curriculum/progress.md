@@ -1,6 +1,6 @@
 # Suivi de progression
 
-Dernière mise à jour : 2026-12-16
+Dernière mise à jour : 2026-12-19
 
 ## Profil et objectif
 - Objectif : devenir développeur Front-End et être prêt à postuler.
@@ -19,9 +19,9 @@ Dernière mise à jour : 2026-12-16
 ## Tableau des notions
 | Domaine | Notion | Niveau (0–4) | Dernière pratique | À revoir / preuve attendue |
 |---|---|---:|---|---|
-| JavaScript | Fonctions, conditions, boucles | 2 | 2026-12-16 | Exo 001 avec aide guidée ; retenir validation seule |
-| JavaScript | Tableaux et objets | 1 | 2026-12-16 | Utilisés dans 001 ; focus J2 à venir |
-| JavaScript | map/filter/reduce/find | 1 | 2026-12-16 | `reduce` utilisé dans 001 |
+| JavaScript | Fonctions, conditions, boucles | 2 | 2026-12-19 | Renforcé en 001 et 002 ; retenir sans aide |
+| JavaScript | Tableaux et objets | 2 | 2026-12-19 | Exo 002 avec aide guidée ; rétention immutabilité |
+| JavaScript | map/filter/reduce/find | 1 | 2026-12-16 | `reduce` en 001 ; focus J3 à venir |
 | JavaScript | Scope et closures | 0 | — | |
 | JavaScript | DOM et événements | 0 | — | |
 | JavaScript | Promises, async/await, Fetch | 0 | — | |
@@ -39,10 +39,12 @@ Dernière mise à jour : 2026-12-16
 ## Historique des sessions
 | Date | Exercice / sujet | Statut | Score | Aide utilisée | Difficultés / prochaine action |
 |---|---|---|---:|---|---|
-| 2026-12-16 | 001 Analyseur de statistiques | Terminé (corrigé après revue) | 76 | Questions guidées (pas de solution) | Validation type / cas limites ; prochaine = J2 tableaux & objets |
+| 2026-12-19 | 002 Inventaire de produits | Terminé (corrigé après revue) | 89 | Questions guidées (pas de solution) | Shallow copy, `=` vs `===`, vide vs null ; prochaine = J3 |
+| 2026-12-16 | 001 Analyseur de statistiques | Terminé (corrigé après revue) | 76 | Questions guidées (pas de solution) | Validation type / cas limites ; suivante = J2 |
 
 ## Exercices à refaire sans aide
 - 001 — Analyseur de statistiques (rétention : validation d'entrées + stats)
+- 002 — Inventaire de produits (rétention : immutabilité / shallow copy)
 
 ## Règle
 Ne monte pas une notion au niveau 3 ou 4 sur la seule base d'une correction ou d'une explication assistée. Note les preuves concrètes d'autonomie.
